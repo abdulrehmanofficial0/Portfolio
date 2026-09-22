@@ -1,0 +1,12 @@
+{
+  "name": "Abdul Rehman — AI Developer Portfolio",
+  "short_name": "AR Portfolio",
+  "description": "AI Developer & Machine Learning Engineer portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0E1A",
+  "theme_color": "#0B0E1A",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
