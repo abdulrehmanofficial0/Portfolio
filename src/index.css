@@ -20,12 +20,18 @@ html.light {
   scroll-behavior: smooth;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
 html.light {
   color-scheme: light;
 }
 
 body {
   @apply bg-base-900 text-ink-200 font-body antialiased transition-colors duration-500;
+  overflow-x: hidden;
 }
 
 html.light body {

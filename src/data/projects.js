@@ -143,4 +143,38 @@ export const projects = [
     demo: '',
     image: '/projects/ai-portfolio.png',
   },
+  {
+    id: 'lead-mobile-boot',
+    title: 'Lead Mobile Store & Device Services',
+    category: 'Web Development',
+    description:
+      'A responsive mobile retail and services web application built for showcasing smartphones, accessories, device repairs, and customer inquiries.',
+    stack: ['Bootstrap', 'HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
+    features: [
+      'Fully responsive mobile-first user interface and product catalog',
+      'Device service booking and customer inquiry forms',
+      'Interactive smartphone showcase and category filtering',
+      'Optimized lightweight styling with fast load times across mobile devices',
+    ],
+    github: 'https://github.com/abdulrehmanofficial0/Lead-Mobile-Boot',
+    demo: '',
+    image: '/projects/smart-inventory.jpg',
+  },
+  {
+    id: 'grocery-general-store',
+    title: 'Grocery & General Store E-Commerce',
+    category: 'Web Development',
+    description:
+      'A modern grocery and retail store e-commerce platform featuring dynamic product listings, category navigation, shopping cart, and order checkout flow.',
+    stack: ['JavaScript', 'HTML5', 'CSS3', 'Responsive Design', 'E-Commerce'],
+    features: [
+      'Dynamic product catalog with grocery item categorization and pricing',
+      'Interactive cart management, order summary, and checkout system',
+      'Mobile-optimized touch navigation and accessible product grids',
+      'Fast responsive search and localized product discovery',
+    ],
+    github: 'https://github.com/abdulrehmanofficial0/-Grocery-General-Store-Website',
+    demo: '',
+    image: '/projects/online-coffee-shop.jpg',
+  },
 ]

@@ -1,5 +1,5 @@
 export const stats = [
-  { id: 1, label: 'Projects Completed', value: 9, suffix: '+' },
+  { id: 1, label: 'Projects Completed', value: 10, suffix: '+' },
   { id: 2, label: 'Technologies Used', value: 20, suffix: '+' },
   { id: 3, label: 'Certificates Earned', value: 3, suffix: '+' },
   { id: 4, label: 'Years Learning', value: 3, suffix: '+' },

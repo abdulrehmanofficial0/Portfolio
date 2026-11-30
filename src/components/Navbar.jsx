@@ -99,7 +99,7 @@ export default function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-base-950/95 backdrop-blur-xl lg:hidden"
+            className="fixed inset-0 z-50 bg-base-950/95 backdrop-blur-xl lg:hidden overflow-y-auto pb-12"
           >
             <div className="flex justify-end p-5">
               <button

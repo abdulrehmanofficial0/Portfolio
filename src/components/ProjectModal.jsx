@@ -18,7 +18,7 @@ export default function ProjectModal({ project, onClose }) {
             exit={{ opacity: 0, scale: 0.92, y: 20 }}
             transition={{ duration: 0.3 }}
             onClick={(e) => e.stopPropagation()}
-            className="glass rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-7 relative"
+            className="glass rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-5 sm:p-7 relative"
           >
             <button
               onClick={onClose}
@@ -66,7 +66,7 @@ export default function ProjectModal({ project, onClose }) {
               ))}
             </ul>
 
-            <div className="flex items-center gap-4 mt-7">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 mt-7">
               <a
                 href={project.github}
                 target="_blank"

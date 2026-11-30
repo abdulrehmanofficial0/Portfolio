@@ -105,9 +105,9 @@ export default function Contact() {
             <span className="w-11 h-11 rounded-xl bg-gradient-to-br from-neon-blue to-neon-purple flex items-center justify-center text-white shrink-0">
               <FaEnvelope />
             </span>
-            <div className="flex-1">
+            <div className="flex-1 min-w-0">
               <p className="text-xs font-mono text-ink-400 uppercase">Email</p>
-              <p className="text-sm mt-0.5">abdullrehmanansari176@gmail.com</p>
+              <p className="text-sm mt-0.5 break-all">abdullrehmanansari176@gmail.com</p>
             </div>
             <button
               onClick={copyEmail}
